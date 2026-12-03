@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repo-doctor"
+version = "1.0.0"
+description = "Zero-dependency Python CLI that audits any local project for GitHub readiness, secret leaks, broken README links, and LOC stats."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Oxtiicvibxs" }]
+
+[project.scripts]
+repo-doctor = "repo_doctor:main"
+
+[tool.setuptools]
+py-modules = ["repo_doctor"]
